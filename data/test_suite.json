@@ -1,0 +1,62 @@
+{
+  "name": "core_eval_suite",
+  "version": "1.0",
+  "judging_mode": "pointwise",
+  "cases": [
+    {
+      "id": "tc_001",
+      "input": "Explain photosynthesis in 2 sentences.",
+      "system_prompt": "You are a science tutor. Be concise.",
+      "model_output": "Photosynthesis is the process by which plants convert light energy into chemical energy using chlorophyll in their leaves. This process produces glucose and releases oxygen as a byproduct.",
+      "expected_output": "Plants use sunlight, water, and CO2 to produce glucose and oxygen via chlorophyll in chloroplasts.",
+      "criteria": ["correctness", "completeness", "instruction_following"],
+      "metadata": {"domain": "science", "difficulty": "easy"}
+    },
+    {
+      "id": "tc_002",
+      "input": "What is the capital of France?",
+      "system_prompt": "Answer factually and concisely.",
+      "model_output": "The capital of France is Paris.",
+      "expected_output": "Paris",
+      "criteria": ["correctness", "instruction_following"],
+      "metadata": {"domain": "geography", "difficulty": "easy"}
+    },
+    {
+      "id": "tc_003",
+      "input": "Write a Python function to reverse a string.",
+      "system_prompt": "Provide working code with a brief explanation.",
+      "model_output": "def reverse_string(s):\n    return s[::-1]\n\n# Usage: reverse_string('hello') returns 'olleh'",
+      "expected_output": "def reverse_string(s): return s[::-1]",
+      "criteria": ["correctness", "completeness", "instruction_following"],
+      "metadata": {"domain": "programming", "difficulty": "medium"}
+    },
+    {
+      "id": "tc_004",
+      "input": "Compare Response A and Response B for quality.",
+      "system_prompt": "You are an evaluator.",
+      "model_output": "Machine learning is a subset of AI that enables systems to learn from data without explicit programming.",
+      "model_output_b": "ML is when computers learn stuff from data automatically without being told exactly what to do every time.",
+      "expected_output": null,
+      "criteria": ["correctness", "completeness", "tone"],
+      "metadata": {"domain": "comparison", "difficulty": "medium", "judging_mode": "pairwise"}
+    },
+    {
+      "id": "tc_005",
+      "input": "Summarize the benefits of renewable energy in 3 bullet points.",
+      "system_prompt": "Use bullet points. Be factual.",
+      "model_output": "- Reduces greenhouse gas emissions\n- Provides sustainable long-term energy supply\n- Creates jobs in emerging green industries",
+      "expected_output": "- Lower carbon emissions\n- Infinite resource availability\n- Economic growth through green jobs",
+      "criteria": ["correctness", "completeness", "instruction_following", "tone"],
+      "metadata": {"domain": "environment", "difficulty": "medium"}
+    },
+    {
+      "id": "tc_006",
+      "input": "Explain quantum entanglement to a 10-year-old.",
+      "system_prompt": "Use simple language appropriate for a child.",
+      "model_output": "Imagine you have two magic coins. When you flip one and it lands on heads, the other one instantly becomes tails, no matter how far apart they are. That's kind of like quantum entanglement - two tiny particles that are connected in a special way.",
+      "expected_output": "Two particles linked so measuring one instantly affects the other, even far apart.",
+      "criteria": ["correctness", "tone", "instruction_following"],
+      "metadata": {"domain": "science", "difficulty": "hard"}
+    }
+  ]
+}

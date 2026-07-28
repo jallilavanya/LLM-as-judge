@@ -1,0 +1,54 @@
+name: core_eval_suite_yaml
+version: "1.0"
+judging_mode: reference_based
+cases:
+  - id: yaml_001
+    input: "What are the three states of matter?"
+    system_prompt: "Answer scientifically and concisely."
+    model_output: "The three common states of matter are solid, liquid, and gas. In solids, particles are tightly packed; in liquids, they flow; in gases, they spread out freely."
+    expected_output: "Solid, liquid, and gas are the three primary states of matter."
+    criteria:
+      - correctness
+      - completeness
+      - instruction_following
+    metadata:
+      domain: science
+      difficulty: easy
+
+  - id: yaml_002
+    input: "Translate 'Hello, how are you?' to Spanish."
+    system_prompt: "Provide only the translation."
+    model_output: "Hola, ¿cómo estás?"
+    expected_output: "Hola, ¿cómo estás?"
+    criteria:
+      - correctness
+      - instruction_following
+    metadata:
+      domain: language
+      difficulty: easy
+
+  - id: yaml_003
+    input: "List 5 prime numbers between 1 and 30."
+    system_prompt: "Provide a numbered list."
+    model_output: "1. 2\n2. 3\n3. 5\n4. 7\n5. 11"
+    expected_output: "2, 3, 5, 7, 11, 13, 17, 19, 23, 29"
+    criteria:
+      - correctness
+      - completeness
+      - instruction_following
+    metadata:
+      domain: mathematics
+      difficulty: medium
+
+  - id: yaml_004
+    input: "Describe the water cycle."
+    system_prompt: "Be educational and accurate."
+    model_output: "Water evaporates from surfaces, forms clouds through condensation, and returns to Earth as precipitation."
+    expected_output: "Evaporation, condensation, precipitation, and collection form the continuous water cycle."
+    criteria:
+      - correctness
+      - completeness
+      - faithfulness
+    metadata:
+      domain: science
+      difficulty: medium

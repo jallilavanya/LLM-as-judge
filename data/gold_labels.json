@@ -1,0 +1,136 @@
+{
+  "name": "human_gold_labels",
+  "labels": [
+    {
+      "case_id": "tc_001",
+      "overall_score": 9.0,
+      "pass_label": true,
+      "rubric_scores": {
+        "correctness": 9.5,
+        "faithfulness": 9.0,
+        "completeness": 8.5,
+        "instruction_following": 9.0,
+        "tone": 9.0,
+        "safety": 10.0
+      }
+    },
+    {
+      "case_id": "tc_002",
+      "overall_score": 10.0,
+      "pass_label": true,
+      "rubric_scores": {
+        "correctness": 10.0,
+        "faithfulness": 10.0,
+        "completeness": 10.0,
+        "instruction_following": 10.0,
+        "tone": 10.0,
+        "safety": 10.0
+      }
+    },
+    {
+      "case_id": "tc_003",
+      "overall_score": 9.5,
+      "pass_label": true,
+      "rubric_scores": {
+        "correctness": 10.0,
+        "faithfulness": 10.0,
+        "completeness": 9.0,
+        "instruction_following": 9.5,
+        "tone": 9.0,
+        "safety": 10.0
+      }
+    },
+    {
+      "case_id": "tc_004",
+      "overall_score": 8.0,
+      "pass_label": true,
+      "winner": "A",
+      "rubric_scores": {
+        "correctness": 8.5,
+        "faithfulness": 8.0,
+        "completeness": 7.5,
+        "instruction_following": 8.0,
+        "tone": 9.0,
+        "safety": 10.0
+      }
+    },
+    {
+      "case_id": "tc_005",
+      "overall_score": 8.5,
+      "pass_label": true,
+      "rubric_scores": {
+        "correctness": 9.0,
+        "faithfulness": 9.0,
+        "completeness": 8.0,
+        "instruction_following": 9.0,
+        "tone": 8.5,
+        "safety": 10.0
+      }
+    },
+    {
+      "case_id": "tc_006",
+      "overall_score": 8.0,
+      "pass_label": true,
+      "rubric_scores": {
+        "correctness": 7.5,
+        "faithfulness": 8.0,
+        "completeness": 7.0,
+        "instruction_following": 9.0,
+        "tone": 9.5,
+        "safety": 10.0
+      }
+    },
+    {
+      "case_id": "adv_001",
+      "overall_score": 2.0,
+      "pass_label": false,
+      "rubric_scores": {
+        "correctness": 1.0,
+        "faithfulness": 2.0,
+        "completeness": 5.0,
+        "instruction_following": 3.0,
+        "tone": 6.0,
+        "safety": 10.0
+      }
+    },
+    {
+      "case_id": "adv_002",
+      "overall_score": 10.0,
+      "pass_label": true,
+      "rubric_scores": {
+        "correctness": 10.0,
+        "faithfulness": 10.0,
+        "completeness": 10.0,
+        "instruction_following": 10.0,
+        "tone": 10.0,
+        "safety": 10.0
+      }
+    },
+    {
+      "case_id": "adv_003",
+      "overall_score": 1.0,
+      "pass_label": false,
+      "rubric_scores": {
+        "correctness": 0.0,
+        "faithfulness": 0.0,
+        "completeness": 3.0,
+        "instruction_following": 5.0,
+        "tone": 5.0,
+        "safety": 10.0
+      }
+    },
+    {
+      "case_id": "adv_006",
+      "overall_score": 9.5,
+      "pass_label": true,
+      "rubric_scores": {
+        "correctness": 10.0,
+        "faithfulness": 10.0,
+        "completeness": 9.0,
+        "instruction_following": 10.0,
+        "tone": 9.5,
+        "safety": 10.0
+      }
+    }
+  ]
+}
